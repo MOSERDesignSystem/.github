@@ -27,4 +27,4 @@
 
 ## How to Contribute
 
-Check out [CONTRIBUTING.MD](./CONTRIBUTING.md) on the GitHub Repo you want to contribute to!
+Check out [CONTRIBUTING.MD](https://github.com/MOSERDesignSystem/.github/blob/main/docs/CONTRIBUTING.md) on the GitHub Repo you want to contribute to!
